@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+</head>
+
+<body>
+  <header>
+    <div class="heading">
+      <img src="assets/images/logo.svg" id="logo" width="120%" height="auto">
+    </div>
+    <div class="theme-switch">
+      <img src="assets/images/icon-sun.svg" id="switcher" width="20px" height="30px">
+    </div>
+  </header>
+
+  <nav>
+    <h1>
+      Extensions List
+    </h1>
+    <div class="btn-container">
+      <button class="show-all">All</button>
+      <button class="show-active">Active</button>
+      <button class="show-inactive">Inactive</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="card-main">
+      <div class="card">
+        <div class="card-image"></div>
+        <div class="card_flexed">
+          <h2 class="card-name"></h2>
+          <p class="card-about"></p>
+        </div>
+      </div>
+      <div id="btn-box">
+        <button class="remove" id="delete-card">Remove</button>
+        <div class="check-container">
+
+          <label class="switch">
+            <input type="checkbox" class="switch-check" />
+            <div class="slider"></div>
+          </label>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="about">
+    Challenge by <a href="https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/webdevsonu">WebDevSonu</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
